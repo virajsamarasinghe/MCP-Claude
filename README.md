@@ -7,6 +7,10 @@
 
 > The universal adapter for AI applications. Standardize how LLMs connect to data sources and tools.
 
+<a href="https://glama.ai/mcp/servers/@virajsamarasinghe/MCP-Claude">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@virajsamarasinghe/MCP-Claude/badge" alt="MCP-Claude MCP server" />
+</a>
+
 ## 📖 Table of Contents
 - [Why MCP?](#-why-mcp)
 - [Architecture](#-architecture)
